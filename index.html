@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Beautiful Girl</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="nav-logo">My Beautiful Girl</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Her</a></li>
+                    <li><a href="#memories" class="nav-link">Memories</a></li>
+                    <li><a href="#calendar" class="nav-link">Special Day</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <div class="hero-content" id="home">
+            <div class="hero-text">
+                <h1 class="hero-title">She's Amazing</h1>
+                <p class="hero-subtitle">The most wonderful person in my world</p>
+                <a href="#about" class="hero-btn" onclick="scrollToSection('about'); return false;">
+                    Learn More About Her <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-photo.jpg" alt="My Beautiful Girl" class="hero-image-photo">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About My Amazing Girl</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Why She's Special</h3>
+                    <div class="qualities">
+                        <div class="quality-item">
+                            <i class="fas fa-smile"></i>
+                            <h4>Her Beautiful Smile</h4>
+                            <p>Her smile lights up every room and makes my day brighter</p>
+                        </div>
+                        <div class="quality-item">
+                            <i class="fas fa-heart"></i>
+                            <h4>Her Kind Heart</h4>
+                            <p>She has the most caring and compassionate soul</p>
+                        </div>
+                        <div class="quality-item">
+                            <i class="fas fa-star"></i>
+                            <h4>Her Amazing Personality</h4>
+                            <p>Funny, smart, and absolutely wonderful to be around</p>
+                        </div>
+                        <div class="quality-item">
+                            <i class="fas fa-sun"></i>
+                            <h4>She Brightens My Days</h4>
+                            <p>Every moment with her is a blessing and makes life better</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="memories" class="memories-section">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="memories-grid">
+                <div class="memory-card">
+                    <div class="memory-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>First Date</h3>
+                    <p>That perfect coffee date where everything just clicked</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Adventure Together</h3>
+                    <p>All the amazing places we've explored side by side</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Special Moments</h3>
+                    <p>Birthdays, holidays, and all the little surprises</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Cozy Nights</h3>
+                    <p>Movie nights and quiet evenings just being together</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calendar" class="calendar-section">
+        <div class="container">
+            <h2 class="section-title">Her Special Birthday Adventure</h2>
+            <div class="birthday-header">
+                <div class="birthday-info">
+                    <h3>A Perfect Day Planned Just for You</h3>
+                    <p>From cozy beginnings to dancing the night away - every moment crafted with love</p>
+                </div>
+                <div class="date-display">
+                    <div class="date-card">
+                        <div class="date-month">Birthday</div>
+                        <div class="date-day">Special</div>
+                        <div class="date-year">Day</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item afternoon">
+                    <div class="timeline-marker">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Afternoon</div>
+                        <h4>Something Unique & Cozy</h4>
+                        <div class="venue">
+                            <h5><i class="fas fa-book"></i> The Midtown Scholar Bookstore Café</h5>
+                            <p class="location">Harrisburg</p>
+                            <p>Start with a relaxed vibe — grab coffee, browse books, and spend some quiet time together before the night ramps up. It sets a thoughtful tone and gives you something memorable beyond bars.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item dinner">
+                    <div class="timeline-marker">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Dinner</div>
+                        <h4>A Birthday Meal</h4>
+                        <div class="venue">
+                            <h5><i class="fas fa-birthday-cake"></i> The Millworks</h5>
+                            <p class="location">Harrisburg</p>
+                            <p>Artsy atmosphere with farm-to-table food and local beer/wine. Great for a "birthday dinner" feel without being too formal. We'll let them know it's your birthday, and they'll likely do something small to make it special.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item evening">
+                    <div class="timeline-marker">
+                        <i class="fas fa-cocktail"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Evening</div>
+                        <h4>Drinks & Vibes</h4>
+                        <div class="venue-group">
+                            <div class="venue">
+                                <h5><i class="fas fa-beer"></i> Appalachian Brewing Company</h5>
+                                <p class="location">Harrisburg</p>
+                                <p>Casual spot to grab a craft beer or cider after dinner.</p>
+                            </div>
+                            <div class="venue">
+                                <h5><i class="fas fa-glass-martini"></i> High Dive</h5>
+                                <p class="location">Harrisburg</p>
+                                <p>Trendy cocktail bar — perfect for a celebratory drink.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item late-night">
+                    <div class="timeline-marker">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-time">Late Night</div>
+                        <h4>Energy & Fun</h4>
+                        <div class="venue-group">
+                            <div class="venue">
+                                <h5><i class="fas fa-dancing"></i> Level 2 or District Bar & Lounge</h5>
+                                <p class="location">Harrisburg</p>
+                                <p>Dance, music, and a lively crowd to close out the night with high energy.</p>
+                            </div>
+                            <div class="venue optional">
+                                <h5><i class="fas fa-guitar"></i> Lovedraft's Brewing Co.</h5>
+                                <p class="location">Optional add-on for live music</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bonus-section">
+                <h3><i class="fas fa-star"></i> Bonus Touches</h3>
+                <div class="bonus-grid">
+                    <div class="bonus-card wine">
+                        <i class="fas fa-wine-glass"></i>
+                        <h4>For Wine Lovers</h4>
+                        <p><strong>Superme Jazz Wine</strong> - A classy glass and live jazz if you're feeling fancy</p>
+                    </div>
+                    <div class="bonus-card history">
+                        <i class="fas fa-landmark"></i>
+                        <h4>History & Quirky</h4>
+                        <p><strong>The Lost Pint: Pub Crawl Through History</strong> - Perfect for a unique evening twist</p>
+                    </div>
+                    <div class="bonus-card late-snack">
+                        <i class="fas fa-hamburger"></i>
+                        <h4>Late Night Snack</h4>
+                        <p><strong>Dockside Willies</strong> - Open late with a laid-back riverside vibe</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/photo1.jpg" alt="Beautiful Memory 1" class="gallery-photo">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo2.jpg" alt="Beautiful Memory 2" class="gallery-photo">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo3.jpg" alt="Beautiful Memory 3" class="gallery-photo">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo4.jpg" alt="Beautiful Memory 4" class="gallery-photo">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo5.jpg" alt="Beautiful Memory 5" class="gallery-photo">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/photo6.jpg" alt="Beautiful Memory 6" class="gallery-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3>Made with Love</h3>
+                <p>A special website dedicated to the most amazing girl in the world</p>
+                <div class="social-links">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <span class="lightbox-nav lightbox-prev" onclick="prevImage()">‹</span>
+            <span class="lightbox-nav lightbox-next" onclick="nextImage()">›</span>
+            <img id="lightbox-img" src="" alt="">
+            <div class="lightbox-counter">
+                <span id="current-image">1</span> / <span id="total-images">6</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
